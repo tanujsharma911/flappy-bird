@@ -1,0 +1,12 @@
+body {
+  text-align: center;
+}
+#board {
+  margin: 10px auto;
+  background-image: url("../../public/bg.png");
+  border: 2px solid black;
+}
+
+p {
+  color: rgb(127, 127, 127);
+}
